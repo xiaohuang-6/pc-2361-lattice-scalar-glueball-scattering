@@ -1,0 +1,163 @@
+{
+  "precision": "flint/mpmath 60 dps (zeta) + 40 dps (poles) + SymPy 1.14.0 exact",
+  "schur_complement_theorem": {
+    "im_Keff_inv_formula": "Im(K_eff^-1) = -[rho_O / (d_r^2 + rho_O^2)] * b b^T  <= 0 (negative semidefinite for open omitted channel rho_O > 0)",
+    "im_schur_general_identity_residual": 0,
+    "im_schur_kOO0_identity_residual": 0,
+    "null_control_b_eq_0": "Im(K_eff^-1) == 0 identically when omitted channel decouples"
+  },
+  "synthetic_4pi_bias_and_fisher": {
+    "baseline_3ch_sqrt_s_MeV": {
+      "im": -97.66357449761873,
+      "re": 1850.8888798402368
+    },
+    "benchmark_tag": "SYNTHETIC_METHODOLOGICAL_CONTROL_NOT_LATTICE_DATA",
+    "br_4pi_sweep": [
+      {
+        "actual_br_4pi_pdg": 0.0,
+        "bias_Gamma_MeV": 0.0,
+        "bias_M_MeV": 0.0,
+        "bias_abs_sqrt_s_MeV": 0.0,
+        "bias_cKK_over_cpipi_pct": 0.0,
+        "g4_GeV": 0.0,
+        "im_Keff_inv_min_eig_above_mbare": 0.0,
+        "naive_3ch_Gamma_MeV": 195.32714899523745,
+        "naive_3ch_M_MeV": 1850.8888798402368,
+        "naive_3ch_cKK_over_cpipi": 2.422634930945514,
+        "target_br_4pi": 0.0,
+        "true_Gamma_MeV": 195.32714899523745,
+        "true_M_MeV": 1850.8888798402368,
+        "true_cKK_over_cpipi": 2.422634930945514
+      },
+      {
+        "actual_br_4pi_pdg": 0.1735231400989562,
+        "bias_Gamma_MeV": -39.76366686720496,
+        "bias_M_MeV": -26.475092217727305,
+        "bias_abs_sqrt_s_MeV": 33.10918012604176,
+        "bias_cKK_over_cpipi_pct": -0.07740663515613218,
+        "g4_GeV": 0.28067628550588747,
+        "im_Keff_inv_min_eig_above_mbare": -0.17854538240262693,
+        "naive_3ch_Gamma_MeV": 195.32714899523745,
+        "naive_3ch_M_MeV": 1850.8888798402368,
+        "naive_3ch_cKK_over_cpipi": 2.422634930945514,
+        "target_br_4pi": 0.15,
+        "true_Gamma_MeV": 235.0908158624424,
+        "true_M_MeV": 1877.363972057964,
+        "true_cKK_over_cpipi": 2.424511663843463
+      },
+      {
+        "actual_br_4pi_pdg": 0.33722997485040734,
+        "bias_Gamma_MeV": -95.38755336725362,
+        "bias_M_MeV": -64.73341343597139,
+        "bias_abs_sqrt_s_MeV": 80.40591489075953,
+        "bias_cKK_over_cpipi_pct": -0.182326688568833,
+        "g4_GeV": 0.43740239942700393,
+        "im_Keff_inv_min_eig_above_mbare": -0.4117889582004208,
+        "naive_3ch_Gamma_MeV": 195.32714899523745,
+        "naive_3ch_M_MeV": 1850.8888798402368,
+        "naive_3ch_cKK_over_cpipi": 2.422634930945514,
+        "target_br_4pi": 0.3,
+        "true_Gamma_MeV": 290.71470236249104,
+        "true_M_MeV": 1915.6222932762082,
+        "true_cKK_over_cpipi": 2.4270601092723254
+      },
+      {
+        "actual_br_4pi_pdg": 0.5314369891482842,
+        "bias_Gamma_MeV": -207.95244684491917,
+        "bias_M_MeV": -146.85402404082484,
+        "bias_abs_sqrt_s_MeV": 179.93654274265802,
+        "bias_cKK_over_cpipi_pct": -0.38492650259682926,
+        "g4_GeV": 0.6549113328470707,
+        "im_Keff_inv_min_eig_above_mbare": -0.8293379160848832,
+        "naive_3ch_Gamma_MeV": 195.32714899523745,
+        "naive_3ch_M_MeV": 1850.8888798402368,
+        "naive_3ch_cKK_over_cpipi": 2.422634930945514,
+        "target_br_4pi": 0.49,
+        "true_Gamma_MeV": 403.2795958401566,
+        "true_M_MeV": 1997.7429038810615,
+        "true_cKK_over_cpipi": 2.4319963293594005
+      },
+      {
+        "actual_br_4pi_pdg": 0.745726552704087,
+        "bias_Gamma_MeV": -507.40126240467004,
+        "bias_M_MeV": -400.4048448044798,
+        "bias_abs_sqrt_s_MeV": 474.01271081624253,
+        "bias_cKK_over_cpipi_pct": -0.8880440133582574,
+        "g4_GeV": 1.0714126908651966,
+        "im_Keff_inv_min_eig_above_mbare": -1.6335877392195373,
+        "naive_3ch_Gamma_MeV": 195.32714899523745,
+        "naive_3ch_M_MeV": 1850.8888798402368,
+        "naive_3ch_cKK_over_cpipi": 2.422634930945514,
+        "target_br_4pi": 0.72,
+        "true_Gamma_MeV": 702.7284113999075,
+        "true_M_MeV": 2251.2937246447163,
+        "true_cKK_over_cpipi": 2.444341761625646
+      }
+    ],
+    "fisher_8param_hadspec_proxy": {
+      "1vol_L16_rest": {
+        "condition_number": null,
+        "max_eig": 346.83581503654017,
+        "min_eig": -1.4355671131755348e-14,
+        "n_levels": 2,
+        "rank": 2,
+        "rms_param_sigma": null
+      },
+      "1vol_L24_5frames": {
+        "condition_number": 11369523.3221305,
+        "max_eig": 3045.1444024486445,
+        "min_eig": 0.00026783395540614665,
+        "n_levels": 25,
+        "rank": 8,
+        "rms_param_sigma": 22.530605320290526
+      },
+      "2vol_L16_L24_rest": {
+        "condition_number": null,
+        "max_eig": 1289.1860525684951,
+        "min_eig": -8.72211725691719e-14,
+        "n_levels": 5,
+        "rank": 5,
+        "rms_param_sigma": null
+      },
+      "2vol_L20_24_5frames": {
+        "condition_number": 1727850.379908771,
+        "max_eig": 4342.722236693794,
+        "min_eig": 0.002513367064180109,
+        "n_levels": 43,
+        "rank": 8,
+        "rms_param_sigma": 8.636781352308608
+      },
+      "3vol_L16_20_24_5frames": {
+        "condition_number": 1165285.0869536488,
+        "max_eig": 5199.053176976882,
+        "min_eig": 0.0044616147886767585,
+        "n_levels": 56,
+        "rank": 8,
+        "rms_param_sigma": 6.467464910314466
+      },
+      "3vol_L16_20_24_rest": {
+        "condition_number": null,
+        "max_eig": 1842.1474228910652,
+        "min_eig": -3.6661101948581676e-13,
+        "n_levels": 8,
+        "rank": 6,
+        "rms_param_sigma": null
+      }
+    }
+  },
+  "theorem": "Theorem 2: Certified Luscher zeta Z_00^d(1;q^2), exact Schur-complement omitted-channel theorem, synthetic 4-channel 4pi-truncation bias benchmark, and Fisher Information volume/frame conditioning",
+  "zeta_and_luscher_constants": {
+    "alpha_independence_err": 1.0627985628539253e-44,
+    "bound_state_exp_tail_dev": 5.768587796879938e-08,
+    "bound_state_ratio_at_kt_2p5": 0.999999942314122,
+    "c0_computed": "-8.913632917585151272687",
+    "c0_prime_computed": "16.5323159597616696",
+    "c1_luscher_computed": "-2.8372974794806194767",
+    "c2_luscher_computed": "6.375183165674913",
+    "luscher_asy_rel_diff_at_aL_0p02": 6.025350455377033e-05,
+    "moving_frame_alpha_err": 5.143855574942565e-46,
+    "truncation_err_n3_vs_n10": 6.636896031151469e-05,
+    "z00_moving_d001_g1p25_at_0p45": "-2.367633501511183554838188",
+    "z00_rest_at_0p37": "-1.074539074571343845609381"
+  }
+}

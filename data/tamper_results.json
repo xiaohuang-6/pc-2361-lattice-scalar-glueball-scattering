@@ -1,0 +1,247 @@
+{
+  "n_failed": 0,
+  "n_passed": 40,
+  "n_tests": 40,
+  "tests": [
+    {
+      "desc": "audit_literature.py refuses python3 -O with exit 2",
+      "detail": "rc=2",
+      "id": "T-01",
+      "passed": true
+    },
+    {
+      "desc": "audit_literature.py refuses PYTHONOPTIMIZE=1 with exit 2",
+      "detail": "rc=2",
+      "id": "T-02",
+      "passed": true
+    },
+    {
+      "desc": "build_manifest.py refuses python3 -O with exit 2",
+      "detail": "rc=2",
+      "id": "T-03",
+      "passed": true
+    },
+    {
+      "desc": "build_manifest.py refuses PYTHONOPTIMIZE=1 with exit 2",
+      "detail": "rc=2",
+      "id": "T-04",
+      "passed": true
+    },
+    {
+      "desc": "check_md_hygiene.py refuses python3 -O with exit 2",
+      "detail": "rc=2",
+      "id": "T-05",
+      "passed": true
+    },
+    {
+      "desc": "check_md_hygiene.py refuses PYTHONOPTIMIZE=1 with exit 2",
+      "detail": "rc=2",
+      "id": "T-06",
+      "passed": true
+    },
+    {
+      "desc": "make_figures.py refuses python3 -O with exit 2",
+      "detail": "rc=2",
+      "id": "T-07",
+      "passed": true
+    },
+    {
+      "desc": "make_figures.py refuses PYTHONOPTIMIZE=1 with exit 2",
+      "detail": "rc=2",
+      "id": "T-08",
+      "passed": true
+    },
+    {
+      "desc": "prove_theorem_1.py refuses python3 -O with exit 2",
+      "detail": "rc=2",
+      "id": "T-09",
+      "passed": true
+    },
+    {
+      "desc": "prove_theorem_1.py refuses PYTHONOPTIMIZE=1 with exit 2",
+      "detail": "rc=2",
+      "id": "T-10",
+      "passed": true
+    },
+    {
+      "desc": "prove_theorem_2.py refuses python3 -O with exit 2",
+      "detail": "rc=2",
+      "id": "T-11",
+      "passed": true
+    },
+    {
+      "desc": "prove_theorem_2.py refuses PYTHONOPTIMIZE=1 with exit 2",
+      "detail": "rc=2",
+      "id": "T-12",
+      "passed": true
+    },
+    {
+      "desc": "prove_theorem_3.py refuses python3 -O with exit 2",
+      "detail": "rc=2",
+      "id": "T-13",
+      "passed": true
+    },
+    {
+      "desc": "prove_theorem_3.py refuses PYTHONOPTIMIZE=1 with exit 2",
+      "detail": "rc=2",
+      "id": "T-14",
+      "passed": true
+    },
+    {
+      "desc": "prove_theorem_4.py refuses python3 -O with exit 2",
+      "detail": "rc=2",
+      "id": "T-15",
+      "passed": true
+    },
+    {
+      "desc": "prove_theorem_4.py refuses PYTHONOPTIMIZE=1 with exit 2",
+      "detail": "rc=2",
+      "id": "T-16",
+      "passed": true
+    },
+    {
+      "desc": "tamper_tests.py refuses python3 -O with exit 2",
+      "detail": "rc=2",
+      "id": "T-17",
+      "passed": true
+    },
+    {
+      "desc": "tamper_tests.py refuses PYTHONOPTIMIZE=1 with exit 2",
+      "detail": "rc=2",
+      "id": "T-18",
+      "passed": true
+    },
+    {
+      "desc": "T1 CM dispersion error < 1e-60",
+      "detail": "",
+      "id": "T-19",
+      "passed": true
+    },
+    {
+      "desc": "T1 3-ch unitarity error < 1e-35",
+      "detail": "",
+      "id": "T-20",
+      "passed": true
+    },
+    {
+      "desc": "T1 rank-1 residue factorization err < 1e-25",
+      "detail": "",
+      "id": "T-21",
+      "passed": true
+    },
+    {
+      "desc": "T1 tamper: wrong sheet fails smooth continuation",
+      "detail": "diff=1.965",
+      "id": "T-22",
+      "passed": true
+    },
+    {
+      "desc": "T2 Z00^d alpha-independence err < 1e-35",
+      "detail": "",
+      "id": "T-23",
+      "passed": true
+    },
+    {
+      "desc": "T2 null control BR_4pi=0 gives zero pole bias",
+      "detail": "",
+      "id": "T-24",
+      "passed": true
+    },
+    {
+      "desc": "T2 omitted 4pi at BR=49% induces > 10 MeV pole bias",
+      "detail": "179.94 MeV",
+      "id": "T-25",
+      "passed": true
+    },
+    {
+      "desc": "T2 Im(K_eff^-1) min eig strictly negative for BR=49%",
+      "detail": "",
+      "id": "T-26",
+      "passed": true
+    },
+    {
+      "desc": "T2 Fisher 1vol rest underdetermined, 3vol 5fr full rank 8/8",
+      "detail": "",
+      "id": "T-27",
+      "passed": true
+    },
+    {
+      "desc": "T2 synthetic benchmark explicitly tagged",
+      "detail": "",
+      "id": "T-28",
+      "passed": true
+    },
+    {
+      "desc": "T3 scaling slopes are (-3, -6, -9)",
+      "detail": "",
+      "id": "T-29",
+      "passed": true
+    },
+    {
+      "desc": "T3 4pi has 3 I=0 channels and Sym^4 has 1 I=0",
+      "detail": "",
+      "id": "T-30",
+      "passed": true
+    },
+    {
+      "desc": "T4 all 5 gradient-flow 1/eps poles & trace identities == 0",
+      "detail": "",
+      "id": "T-31",
+      "passed": true
+    },
+    {
+      "desc": "T4 GEVP bias at (0.10,-0.10) > 5 deg",
+      "detail": "",
+      "id": "T-32",
+      "passed": true
+    },
+    {
+      "desc": "Python <-> ISO C++17 max rel diff < 1e-6",
+      "detail": "max_rel=2.49e-08",
+      "id": "T-33",
+      "passed": true
+    },
+    {
+      "desc": "audit_literature.py contains ZERO hardcoded bool dicts",
+      "detail": "[]",
+      "id": "T-34",
+      "passed": true
+    },
+    {
+      "desc": "audit_literature.py flags AUD-05 and AUD-10 dynamically",
+      "detail": "['AUD-05', 'AUD-10', 'AUD-30']",
+      "id": "T-35",
+      "passed": true
+    },
+    {
+      "desc": "Manifest rejects 1-byte corruption",
+      "detail": "",
+      "id": "T-36",
+      "passed": true
+    },
+    {
+      "desc": "Manifest rejects deleted file",
+      "detail": "",
+      "id": "T-37",
+      "passed": true
+    },
+    {
+      "desc": "Manifest rejects unexpected extra file",
+      "detail": "",
+      "id": "T-38",
+      "passed": true
+    },
+    {
+      "desc": "Manifest rejects injected .pyc file",
+      "detail": "",
+      "id": "T-39",
+      "passed": true
+    },
+    {
+      "desc": "Manifest rejects redistributed .pdf file",
+      "detail": "",
+      "id": "T-40",
+      "passed": true
+    }
+  ]
+}

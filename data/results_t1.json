@@ -1,0 +1,359 @@
+{
+  "chew_mandelstam_and_sheets": {
+    "benchmark_pole_det_residual": 0.0,
+    "benchmark_pole_sqrt_s_GeV": {
+      "im": "-0.17753877263082741569",
+      "re": "1.8070190738256581176"
+    },
+    "benchmark_schwarz_conjugate_pole_residual": 0.0,
+    "cm_cut_discontinuity_err": 3.065364423941534e-36,
+    "cm_dispersion_integral_err_at_m0p5GeV2": 6.325318765938314e-81,
+    "cm_im_err_at_1p5GeV": 1.532682211970767e-36,
+    "cm_schwarz_err": 0.0,
+    "cm_sheet_I_to_II_cont_err": 3.069364555856539e-36,
+    "cm_threshold_value": 0.0,
+    "cm_value_at_1p5GeV_plus_eps_im": "-0.9825319728902219404976916",
+    "cm_value_at_1p5GeV_plus_eps_re": "1.479855579901403590240781",
+    "cm_value_at_m0p5GeV2": "1.135793639958861108180926",
+    "n_sheets_3ch": 8,
+    "n_sheets_4ch": 16,
+    "residue_couplings_abs_GeV": [
+      0.5132043381358828,
+      0.6375055535341085,
+      0.21924500016583628
+    ],
+    "residue_factorization_max_err": 2.173329782305435e-81,
+    "residue_rank1_max_2x2_minor": 4.751304405051082e-82,
+    "sheets_3ch_sample": [
+      {
+        "abs_det_at_1p7_m0p1i": 12.757320249594331,
+        "sheet_index": 0,
+        "signs_pipi_KK_etaeta": "(+,+,+)"
+      },
+      {
+        "abs_det_at_1p7_m0p1i": 12.602633052935861,
+        "sheet_index": 1,
+        "signs_pipi_KK_etaeta": "(+,+,-)"
+      },
+      {
+        "abs_det_at_1p7_m0p1i": 12.520344320500527,
+        "sheet_index": 2,
+        "signs_pipi_KK_etaeta": "(+,-,+)"
+      },
+      {
+        "abs_det_at_1p7_m0p1i": 12.561802958973637,
+        "sheet_index": 3,
+        "signs_pipi_KK_etaeta": "(+,-,-)"
+      },
+      {
+        "abs_det_at_1p7_m0p1i": 12.592828540316019,
+        "sheet_index": 4,
+        "signs_pipi_KK_etaeta": "(-,+,+)"
+      },
+      {
+        "abs_det_at_1p7_m0p1i": 12.47863766954151,
+        "sheet_index": 5,
+        "signs_pipi_KK_etaeta": "(-,+,-)"
+      },
+      {
+        "abs_det_at_1p7_m0p1i": 12.715517262529927,
+        "sheet_index": 6,
+        "signs_pipi_KK_etaeta": "(-,-,+)"
+      },
+      {
+        "abs_det_at_1p7_m0p1i": 12.79628831051382,
+        "sheet_index": 7,
+        "signs_pipi_KK_etaeta": "(-,-,-)"
+      }
+    ],
+    "unitarity_3ch_err_at_1p7GeV": 6.290443739363813e-42
+  },
+  "flatte_hadspec_1708_check": {
+    "a0_sheet_predicted": "II(-,+)",
+    "a0_width_est_MeV": 7.294806216476956,
+    "f0_sheet_predicted": "II(-,+)",
+    "f0_width_est_MeV": 103.20284549746205,
+    "flatte_ratio_a0_approx": 1.0329932112414553,
+    "flatte_ratio_f0_approx": 1.4949464955367753,
+    "flatte_ratio_f0_c710_c850": 1.5379643436736499,
+    "m_K_GeV": 0.549,
+    "m_eta_GeV": 0.587,
+    "m_pi_GeV": 0.391,
+    "rho_KK_at_a0": 0.3601867920345194,
+    "rho_KK_at_f0": 0.3365070111301236,
+    "rho_pieta_at_a0": 0.5486141717586401,
+    "rho_pipi_at_f0": 0.7417568028399083
+  },
+  "precision": "SymPy 1.14.0 exact + mpmath/flint 80 dps",
+  "subduction_tables": {
+    "O_rest_frame": {
+      "J=0": {
+        "A1": 1,
+        "A2": 0,
+        "E": 0,
+        "T1": 0,
+        "T2": 0
+      },
+      "J=1": {
+        "A1": 0,
+        "A2": 0,
+        "E": 0,
+        "T1": 1,
+        "T2": 0
+      },
+      "J=2": {
+        "A1": 0,
+        "A2": 0,
+        "E": 1,
+        "T1": 0,
+        "T2": 1
+      },
+      "J=3": {
+        "A1": 0,
+        "A2": 1,
+        "E": 0,
+        "T1": 1,
+        "T2": 1
+      },
+      "J=4": {
+        "A1": 1,
+        "A2": 0,
+        "E": 1,
+        "T1": 1,
+        "T2": 1
+      },
+      "J=5": {
+        "A1": 0,
+        "A2": 0,
+        "E": 1,
+        "T1": 2,
+        "T2": 1
+      },
+      "J=6": {
+        "A1": 1,
+        "A2": 1,
+        "E": 1,
+        "T1": 1,
+        "T2": 2
+      }
+    },
+    "moving_frame_A1_even_J": {
+      "d=[001]_C4v": {
+        "J=0+": 1,
+        "J=2+": 1,
+        "J=4+": 2,
+        "J=6+": 2
+      },
+      "d=[002]_C4v": {
+        "J=0+": 1,
+        "J=2+": 1,
+        "J=4+": 2,
+        "J=6+": 2
+      },
+      "d=[011]_C2v": {
+        "J=0+": 1,
+        "J=2+": 2,
+        "J=4+": 3,
+        "J=6+": 4
+      },
+      "d=[111]_C3v": {
+        "J=0+": 1,
+        "J=2+": 1,
+        "J=4+": 2,
+        "J=6+": 3
+      }
+    }
+  },
+  "symbolic_proofs": {
+    "adjugate_rank1_minors_zero": 9,
+    "det_factorization_2ch_residual": 0,
+    "flatte_critical_ratio": "(g1/g2)^2 * (rho1/rho2) = 1",
+    "flatte_sheet_III_half_width_expr": "(g1**2*rr1 + g2**2*rr2)/(2*m0)",
+    "flatte_sheet_II_half_width_expr": "(g1**2*rr1 - g2**2*rr2)/(2*m0)",
+    "flatte_sheet_IV_half_width_expr": "(-g1**2*rr1 + g2**2*rr2)/(2*m0)",
+    "fv_equivalence_residual_max": 0,
+    "symmetry_2ch_residual": 0,
+    "unitarity_2ch_residual": 0,
+    "unitarity_3ch_operator_identity_residual": 0
+  },
+  "theorem": "Theorem 1: Coupled-channel Luscher-KSS-Hansen-Sharpe quantization equivalence, Chew-Mandelstam 2^N-sheet continuation, rank-1 residue factorization, Flatte switching, O_h/little-group subduction, and threshold atlas",
+  "threshold_atlas": {
+    "hadspec_mpi391_1708": [
+      {
+        "channel": "2pi",
+        "threshold_MeV": 782.04,
+        "threshold_at": 0.13812
+      },
+      {
+        "channel": "K Kbar",
+        "threshold_MeV": 1098.2,
+        "threshold_at": 0.19396
+      },
+      {
+        "channel": "eta eta",
+        "threshold_MeV": 1173.62,
+        "threshold_at": 0.20728
+      },
+      {
+        "channel": "eta pi pi",
+        "threshold_MeV": 1368.85,
+        "threshold_at": 0.24176
+      },
+      {
+        "channel": "4pi",
+        "threshold_MeV": 1564.07,
+        "threshold_at": 0.27624
+      }
+    ],
+    "max_even_pion_multiplicity_below_2GeV_pi0": 14,
+    "max_even_pion_multiplicity_below_2GeV_pipm": 14,
+    "physical_2body_stable_open_below_2GeV": 6,
+    "physical_PDG2024": [
+      {
+        "channel": "2pi (pi0 pi0)",
+        "inside_1300_2000_MeV": false,
+        "n_body": 2,
+        "open_below_2000_MeV": true,
+        "threshold_MeV": 269.954,
+        "type": "two-body"
+      },
+      {
+        "channel": "2pi (pi+ pi-)",
+        "inside_1300_2000_MeV": false,
+        "n_body": 2,
+        "open_below_2000_MeV": true,
+        "threshold_MeV": 279.141,
+        "type": "two-body"
+      },
+      {
+        "channel": "4pi (4 pi0)",
+        "inside_1300_2000_MeV": false,
+        "n_body": 4,
+        "open_below_2000_MeV": true,
+        "threshold_MeV": 539.907,
+        "type": "multi-hadron"
+      },
+      {
+        "channel": "4pi (2pi+ 2pi-)",
+        "inside_1300_2000_MeV": false,
+        "n_body": 4,
+        "open_below_2000_MeV": true,
+        "threshold_MeV": 558.282,
+        "type": "multi-hadron"
+      },
+      {
+        "channel": "eta pi0 pi0",
+        "inside_1300_2000_MeV": false,
+        "n_body": 3,
+        "open_below_2000_MeV": true,
+        "threshold_MeV": 817.816,
+        "type": "three-body (G=+)"
+      },
+      {
+        "channel": "6pi (6 pi0)",
+        "inside_1300_2000_MeV": false,
+        "n_body": 6,
+        "open_below_2000_MeV": true,
+        "threshold_MeV": 809.861,
+        "type": "multi-hadron"
+      },
+      {
+        "channel": "K+ K-",
+        "inside_1300_2000_MeV": false,
+        "n_body": 2,
+        "open_below_2000_MeV": true,
+        "threshold_MeV": 987.354,
+        "type": "two-body"
+      },
+      {
+        "channel": "K0 Kbar0",
+        "inside_1300_2000_MeV": false,
+        "n_body": 2,
+        "open_below_2000_MeV": true,
+        "threshold_MeV": 995.222,
+        "type": "two-body"
+      },
+      {
+        "channel": "8pi (8 pi0)",
+        "inside_1300_2000_MeV": false,
+        "n_body": 8,
+        "open_below_2000_MeV": true,
+        "threshold_MeV": 1079.814,
+        "type": "multi-hadron"
+      },
+      {
+        "channel": "eta eta",
+        "inside_1300_2000_MeV": false,
+        "n_body": 2,
+        "open_below_2000_MeV": true,
+        "threshold_MeV": 1095.724,
+        "type": "two-body"
+      },
+      {
+        "channel": "K+ K- pi0 pi0",
+        "inside_1300_2000_MeV": false,
+        "n_body": 4,
+        "open_below_2000_MeV": true,
+        "threshold_MeV": 1257.308,
+        "type": "multi-hadron"
+      },
+      {
+        "channel": "10pi (10 pi0)",
+        "inside_1300_2000_MeV": true,
+        "n_body": 10,
+        "open_below_2000_MeV": true,
+        "threshold_MeV": 1349.768,
+        "type": "multi-hadron"
+      },
+      {
+        "channel": "eta eta'",
+        "inside_1300_2000_MeV": true,
+        "n_body": 2,
+        "open_below_2000_MeV": true,
+        "threshold_MeV": 1505.642,
+        "type": "two-body"
+      },
+      {
+        "channel": "rho rho (nominal)",
+        "inside_1300_2000_MeV": true,
+        "n_body": 2,
+        "open_below_2000_MeV": true,
+        "threshold_MeV": 1550.52,
+        "type": "isobar/quasi-2-body (4pi)"
+      },
+      {
+        "channel": "omega omega (nominal)",
+        "inside_1300_2000_MeV": true,
+        "n_body": 2,
+        "open_below_2000_MeV": true,
+        "threshold_MeV": 1565.32,
+        "type": "isobar/quasi-2-body (6pi)"
+      },
+      {
+        "channel": "12pi (12 pi0)",
+        "inside_1300_2000_MeV": true,
+        "n_body": 12,
+        "open_below_2000_MeV": true,
+        "threshold_MeV": 1619.722,
+        "type": "multi-hadron"
+      },
+      {
+        "channel": "14pi (14 pi0)",
+        "inside_1300_2000_MeV": true,
+        "n_body": 14,
+        "open_below_2000_MeV": true,
+        "threshold_MeV": 1889.675,
+        "type": "multi-hadron"
+      },
+      {
+        "channel": "phi phi (nominal)",
+        "inside_1300_2000_MeV": false,
+        "n_body": 2,
+        "open_below_2000_MeV": false,
+        "threshold_MeV": 2038.922,
+        "type": "two-body"
+      }
+    ],
+    "physical_multihadron_open_below_2GeV_listed": 9
+  }
+}
